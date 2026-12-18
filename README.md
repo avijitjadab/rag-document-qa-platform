@@ -37,7 +37,7 @@ The first upload downloads a small embedding model (about 80 MB), so it can take
 | DELETE | `/documents/{id}` | Remove a document and its vectors |
 | POST | `/chat` | `{question, document_ids?}` returns `{answer, sources}` |
 
-Interactive docs: http://localhost:8000/docs
+
 
 ## Limitations
 - Scanned (image-only) PDFs are rejected because OCR is not included.
